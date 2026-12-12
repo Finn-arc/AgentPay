@@ -1,0 +1,20 @@
+AGENTPAY - QUICK START
+
+1. Install Python 3.10+.
+2. Open this folder in a terminal.
+3. Run START_BACKEND.bat, or follow backend/README.md.
+4. Open http://localhost:8000/docs
+
+Backend demo flow:
+- GET /providers
+- POST /agent/intent
+- POST /agent/plan
+- POST /discover
+- POST /prepare
+- POST /purchases/{id}/approve
+- POST /purchases/{id}/delivery
+- POST /purchases/{id}/settle
+- GET /purchases/{id}
+- GET /audit
+
+This is a hackathon prototype. Agent intent/planning uses deterministic fallback logic; identity checks use seeded demo values; settlement is stored in a local SQLite demo ledger and does not submit blockchain transactions.
